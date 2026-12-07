@@ -71,6 +71,10 @@ manifest.json
 README.md
 ```
 
+## Other Versions
+
+- [Firefox Extension](link-to-firefox-repo)
+
 ## Author
 
 ```md
